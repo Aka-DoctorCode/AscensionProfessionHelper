@@ -1,5 +1,11 @@
 <h1>@project-version@</h1>
 <ul>
+    <li>Updated UI widget definitions in AscensionProfessionHelper.lua for AscensionFactory compatibility.</li>
+    <li>.toc update for version 12.1.7</li>
+</ul>
+<br>
+<h1>@project-version@</h1>
+<ul>
     <li>.toc update</li>
 </ul>
 <br>

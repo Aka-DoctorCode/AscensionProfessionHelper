@@ -657,6 +657,7 @@ local function createUI()
             desc3:SetText("Select your preferred modifier and direction below, then click Apply Bind.")
             
             local modDrop = ctx:createDropdown({
+                    tooltip = nil,
                 parent = panel.content,
                 text = "Modifier",
                 options = {
@@ -673,6 +674,7 @@ local function createUI()
             modDrop:SetPoint("TOPLEFT", desc3, "BOTTOMLEFT", 10, -20)
             
             local dirDrop = ctx:createDropdown({
+                    tooltip = nil,
                 parent = panel.content,
                 text = "Direction",
                 options = {
@@ -687,6 +689,7 @@ local function createUI()
             dirDrop:SetPoint("TOPLEFT", modDrop, "BOTTOMLEFT", 0, -10)
             
             local bindBtn = ctx:createButton({
+                    tooltip = nil,
                 parent = panel.content,
                 text = "Apply Bind",
                 width = 220,
@@ -712,6 +715,7 @@ local function createUI()
             bindBtn:SetPoint("TOPLEFT", dirDrop, "BOTTOMLEFT", 0, -20)
             
             local unbindBtn = ctx:createButton({
+                    tooltip = nil,
                 parent = panel.content,
                 text = "Remove Bind",
                 width = 220,
@@ -736,6 +740,7 @@ local function createUI()
             title2:SetText("Destroy Settings")
 
             local maxQualDrop = ctx:createDropdown({
+                    tooltip = nil,
                 parent = panel.content,
                 text = "Max Disenchant Quality",
                 options = {

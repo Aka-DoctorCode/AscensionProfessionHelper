@@ -1,4 +1,4 @@
-## Interface: 120105
+## Interface: 120107
 ## Title: Ascension Profession Helper
 ## Notes: Streamlines mass Disenchanting, Milling, and Prospecting with a safe queue and keybind support.
 ## Author: Aka-DoctorCode
@@ -6,8 +6,8 @@
 ## Version: @project-version@
 ## SavedVariables: AscensionDB
 ## SavedVariablesPerCharacter: AscensionCharDB
-## RequiredDeps: AscensionSuit
-## IconTexture: Interface\AddOns\AscensionProfessionHelper\Media\AkaDoctorCode.png
+## RequiredDeps: AscensionFactory
+## IconTexture: Interface\AddOns\AscensionProfessionHelper\Media\AkaDoctorCode.jpeg
 ## X-Curse-Project-ID: 1556632
 ## X-Wago-ID: BNBmgLGx
 
